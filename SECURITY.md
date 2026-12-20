@@ -14,7 +14,7 @@ If you discover a security vulnerability in **CaptureDeck** or the **Appx** lice
 
 ## How CaptureDeck is protected
 
-- **Local by design:** Screenshots and recordings stay on the computer. Every window runs with `contextIsolation: true`, `nodeIntegration: false` and `sandbox: true`.
+- **Local by design:** Screenshots and recordings stay on the computer. If you connect your own ElevenLabs account, only the sentences to speak are sent to ElevenLabs, and your key is kept encrypted on your computer. Every window runs with `contextIsolation: true`, `nodeIntegration: false` and `sandbox: true`.
 - **Tamper Protection:** Packaged macOS and Windows binaries ship with **Electron Fuses** locked (`RunAsNode: false`, `EnableNodeOptionsEnvironmentVariable: false`, `EnableNodeCliInspectArguments: false`, `OnlyLoadAppFromAsar: true`, `EnableEmbeddedAsarIntegrityValidation: true`), zero `.map` source maps, and disabled production DevTools.
 - **Cryptographic Licensing:** Desktop entitlements are verified locally using hardcoded **Ed25519 (`EdDSA`)** public-key signatures issued by `https://www.appx.ae`.
 - **Download Verification:** Every official release includes `SHA256SUMS.txt` on [Appx-ae/capturedeck-releases](https://github.com/Appx-ae/capturedeck-releases/releases/latest).

@@ -2,7 +2,7 @@
 
 # CaptureDeck
 
-**Screenshots and screen recording for Mac and Windows. Mark up, hide private details, record, share. Everything stays on your computer.**
+**Screenshots and screen recording for Mac and Windows. Mark up, hide private details, record, share. Your recordings stay on your computer.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Appx-ae/capturedeck-releases?label=download&color=7c3aed)](https://github.com/Appx-ae/capturedeck-releases/releases/latest)
 [![License](https://img.shields.io/badge/license-Proprietary%20%C2%B7%20All%20Rights%20Reserved-334155)](./LICENSE)
@@ -37,7 +37,7 @@ Get them from the **[latest release](https://github.com/Appx-ae/capturedeck-rele
 - **Screen recording:** up to 4K, with computer sound and your microphone. Draw, pause and read private notes that are never in the video.
 - **Private details:** finds card numbers, emails and passwords and covers them for good.
 - **Copy text** out of anything on the screen, and **send to your phone** over your own Wi-Fi.
-- **One take, two languages (Pro):** record in Arabic and get a second video with an English voice, or the other way round.
+- **One take, two languages (Pro):** record in Arabic and get a second video with an English voice, or the other way round. Ten voices are built in, or connect your own ElevenLabs account and use its voices. Then only the sentences to speak are sent to ElevenLabs, never your video.
 - **Make it disappear (Pro):** remove a pop-up from a screenshot, with the background filled in.
 
 The second language needs a Mac with Apple Silicon or a Windows PC, and fetches its speech files (976 MB) once, after you agree.
